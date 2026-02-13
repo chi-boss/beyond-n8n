@@ -9,5 +9,5 @@ While n8n is a powerful orchestrator, sometimes a simple script is:
 - **Maintainable:** Everything lives directly within the ecosystem (e.g., Google Sheets).
 
 ### Contents
-1. **Facebook Ads to Sheets:** Automated ETL tool for creative analysis (Hook Rate, Hold Rate, CPL).
+1. **fb_ads_to_google_sheet_automation** Automated ETL tool for creative analysis (Hook Rate, Hold Rate, CPL).
 2. 
